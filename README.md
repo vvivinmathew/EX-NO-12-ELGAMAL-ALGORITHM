@@ -1,8 +1,8 @@
 # EX-NO-12-ELGAMAL-ALGORITHM
 
 
-## NAME: Gunasundari B
-## REG NO:212224040093
+## NAME: vivin mathew
+## REG NO:212224040367
 
 
 ## AIM:
